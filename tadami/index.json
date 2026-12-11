@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Tadami: Chaturbate",
+    "pkg": "com.sf.tadami.extension.en.chaturbate",
+    "apk": "tadami-en.chaturbate-v1.5.3.apk",
+    "lang": "en",
+    "code": 3,
+    "version": "1.5.3",
+    "sources": [
+      {
+        "name": "Chaturbate",
+        "lang": "en",
+        "id": "2928992449590723709",
+        "baseUrl": "https://chaturbate.com"
+      }
+    ],
+    "sha256": "54859e8a019374ba3b4adaf3ceed9ff7c9be808771c8f20869399ab2fd11f889",
+    "size": 148401
+  },
+  {
+    "name": "Tadami: Eporner",
+    "pkg": "com.sf.tadami.extension.en.eporner",
+    "apk": "tadami-en.eporner-v1.5.28.apk",
+    "lang": "en",
+    "code": 28,
+    "version": "1.5.28",
+    "sources": [
+      {
+        "name": "Eporner",
+        "lang": "en",
+        "id": "9033522435911106698",
+        "baseUrl": "https://www.eporner.com"
+      }
+    ],
+    "sha256": "11a84c21271d23658a58065196d2896360f487180596774b28e3385d620be2aa",
+    "size": 119906
+  },
+  {
+    "name": "Tadami: Hentaiser",
+    "pkg": "com.sf.tadami.extension.en.hentaiser",
+    "apk": "tadami-en.hentaiser-v1.5.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "sources": [
+      {
+        "name": "Hentaiser",
+        "lang": "en",
+        "id": "5215403079439515804",
+        "baseUrl": "https://app.hentaiser.app"
+      }
+    ],
+    "sha256": "372358bfcec91403ca5a140c9a7c90dc5718b363d8a1e850e87a1134764ac5cc",
+    "size": 172078
+  },
+  {
+    "name": "Tadami: PorCore",
+    "pkg": "com.sf.tadami.extension.en.porcore",
+    "apk": "tadami-en.porcore-v1.5.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "sources": [
+      {
+        "name": "PorCore",
+        "lang": "en",
+        "id": "3729257389475870349",
+        "baseUrl": "https://porcore.com"
+      }
+    ],
+    "sha256": "98e6548a680949786c72996b293bab593fc8a7401c731b4a34d37bd5a6f7c8e6",
+    "size": 127921
+  },
+  {
+    "name": "Tadami: tPorn",
+    "pkg": "com.sf.tadami.extension.en.tporn",
+    "apk": "tadami-en.tporn-v1.5.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "sources": [
+      {
+        "name": "tPorn",
+        "lang": "en",
+        "id": "7799925267859123305",
+        "baseUrl": "https://tporn.xxx"
+      }
+    ],
+    "sha256": "a0226163ca4cd5e20cbe57ec7017d27d6f3967df67074b8daae6d2edfb0a610b",
+    "size": 111537
+  },
+  {
+    "name": "Tadami: X-Video",
+    "pkg": "com.sf.tadami.extension.en.xvideo",
+    "apk": "tadami-en.xvideo-v1.5.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "sources": [
+      {
+        "name": "X-Video",
+        "lang": "en",
+        "id": "5248251930717130577",
+        "baseUrl": "https://x-video.tube"
+      }
+    ],
+    "sha256": "9a67ef7366002f7352066957bf70ebbc7071df578fce53a795cec202371df6c6",
+    "size": 127921
+  }
+]
