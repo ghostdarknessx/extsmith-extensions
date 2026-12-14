@@ -2,10 +2,10 @@
   {
     "name": "Tadami: Chaturbate",
     "pkg": "com.sf.tadami.extension.en.chaturbate",
-    "apk": "tadami-en.chaturbate-v1.5.3.apk",
+    "apk": "tadami-en.chaturbate-v1.5.4.apk",
     "lang": "en",
-    "code": 3,
-    "version": "1.5.3",
+    "code": 4,
+    "version": "1.5.4",
     "sources": [
       {
         "name": "Chaturbate",
@@ -14,16 +14,16 @@
         "baseUrl": "https://chaturbate.com"
       }
     ],
-    "sha256": "54859e8a019374ba3b4adaf3ceed9ff7c9be808771c8f20869399ab2fd11f889",
-    "size": 148401
+    "sha256": "6e11d5f4dd50d805dc206e5200d9d60bd0434f4062ba291b0fc6d29d7ad7bb7e",
+    "size": 207918
   },
   {
     "name": "Tadami: Eporner",
     "pkg": "com.sf.tadami.extension.en.eporner",
-    "apk": "tadami-en.eporner-v1.5.28.apk",
+    "apk": "tadami-en.eporner-v1.5.29.apk",
     "lang": "en",
-    "code": 28,
-    "version": "1.5.28",
+    "code": 29,
+    "version": "1.5.29",
     "sources": [
       {
         "name": "Eporner",
@@ -32,16 +32,16 @@
         "baseUrl": "https://www.eporner.com"
       }
     ],
-    "sha256": "11a84c21271d23658a58065196d2896360f487180596774b28e3385d620be2aa",
-    "size": 119906
+    "sha256": "c73195c9ddf65d116d975db2796e163864545e164b8f4b36d9acb8767a804931",
+    "size": 183154
   },
   {
     "name": "Tadami: Hentaiser",
     "pkg": "com.sf.tadami.extension.en.hentaiser",
-    "apk": "tadami-en.hentaiser-v1.5.1.apk",
+    "apk": "tadami-en.hentaiser-v1.5.2.apk",
     "lang": "en",
-    "code": 1,
-    "version": "1.5.1",
+    "code": 2,
+    "version": "1.5.2",
     "sources": [
       {
         "name": "Hentaiser",
@@ -50,16 +50,16 @@
         "baseUrl": "https://app.hentaiser.app"
       }
     ],
-    "sha256": "372358bfcec91403ca5a140c9a7c90dc5718b363d8a1e850e87a1134764ac5cc",
-    "size": 172078
+    "sha256": "07ca102b9ef41c812240f3067d4fc7becc496a6fb16003204764ae172ecc5b0e",
+    "size": 236022
   },
   {
     "name": "Tadami: PorCore",
     "pkg": "com.sf.tadami.extension.en.porcore",
-    "apk": "tadami-en.porcore-v1.5.1.apk",
+    "apk": "tadami-en.porcore-v1.5.2.apk",
     "lang": "en",
-    "code": 1,
-    "version": "1.5.1",
+    "code": 2,
+    "version": "1.5.2",
     "sources": [
       {
         "name": "PorCore",
@@ -68,16 +68,16 @@
         "baseUrl": "https://porcore.com"
       }
     ],
-    "sha256": "98e6548a680949786c72996b293bab593fc8a7401c731b4a34d37bd5a6f7c8e6",
-    "size": 127921
+    "sha256": "35261fa55a06c31fbb85a29b691d65398e98e751fb2b499d1bdec1ccc90609fd",
+    "size": 185570
   },
   {
     "name": "Tadami: tPorn",
     "pkg": "com.sf.tadami.extension.en.tporn",
-    "apk": "tadami-en.tporn-v1.5.1.apk",
+    "apk": "tadami-en.tporn-v1.5.2.apk",
     "lang": "en",
-    "code": 1,
-    "version": "1.5.1",
+    "code": 2,
+    "version": "1.5.2",
     "sources": [
       {
         "name": "tPorn",
@@ -86,16 +86,16 @@
         "baseUrl": "https://tporn.xxx"
       }
     ],
-    "sha256": "a0226163ca4cd5e20cbe57ec7017d27d6f3967df67074b8daae6d2edfb0a610b",
-    "size": 111537
+    "sha256": "6ec1f036f8ad4f06fbf7a2e81a2492f404b2b08b0aeb70dbfe9526f801507007",
+    "size": 170850
   },
   {
     "name": "Tadami: X-Video",
     "pkg": "com.sf.tadami.extension.en.xvideo",
-    "apk": "tadami-en.xvideo-v1.5.1.apk",
+    "apk": "tadami-en.xvideo-v1.5.2.apk",
     "lang": "en",
-    "code": 1,
-    "version": "1.5.1",
+    "code": 2,
+    "version": "1.5.2",
     "sources": [
       {
         "name": "X-Video",
@@ -104,7 +104,25 @@
         "baseUrl": "https://x-video.tube"
       }
     ],
-    "sha256": "9a67ef7366002f7352066957bf70ebbc7071df578fce53a795cec202371df6c6",
-    "size": 127921
+    "sha256": "03e944f7a832b8681cce9084be33a2ea9227b0795ae5a6b98716160bf5850e4e",
+    "size": 185750
+  },
+  {
+    "name": "Tadami: XVideos",
+    "pkg": "com.sf.tadami.extension.ptbr.xvideos",
+    "apk": "tadami-ptbr.xvideos-v1.5.2.apk",
+    "lang": "en",
+    "code": 2,
+    "version": "1.5.2",
+    "sources": [
+      {
+        "name": "XVideos",
+        "lang": "en",
+        "id": "4536641371579876871",
+        "baseUrl": "https://www.xvideos.com"
+      }
+    ],
+    "sha256": "f6fbfc210171f7a5d78f2e61c16b6ce0e5112954bf9dc64a5206e3e0c50e8f2d",
+    "size": 197553
   }
 ]
