@@ -2,10 +2,10 @@
   {
     "name": "Tadami: Chaturbate",
     "pkg": "com.sf.tadami.extension.en.chaturbate",
-    "apk": "tadami-en.chaturbate-v1.5.6.apk",
+    "apk": "tadami-en.chaturbate-v1.5.7.apk",
     "lang": "en",
-    "code": 6,
-    "version": "1.5.6",
+    "code": 7,
+    "version": "1.5.7",
     "sources": [
       {
         "name": "Chaturbate",
@@ -14,8 +14,8 @@
         "baseUrl": "https://chaturbate.com"
       }
     ],
-    "sha256": "5baf687dc9ca540c2d03a5f08295b0835cc8c2718fd408122531a734d6f246c5",
-    "size": 210858
+    "sha256": "3f1f11a1b33251703db2358490bb8837008e27dd1eb7f574f18b8981f549c6cd",
+    "size": 221414
   },
   {
     "name": "Tadami: Eporner",

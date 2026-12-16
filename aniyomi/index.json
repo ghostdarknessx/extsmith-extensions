@@ -2,10 +2,10 @@
   {
     "name": "Aniyomi: Chaturbate",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.chaturbate",
-    "apk": "aniyomi-en.chaturbate-v14.6.apk",
+    "apk": "aniyomi-en.chaturbate-v14.7.apk",
     "lang": "en",
-    "code": 6,
-    "version": "14.6",
+    "code": 7,
+    "version": "14.7",
     "nsfw": 1,
     "sources": [
       {
@@ -15,8 +15,8 @@
         "baseUrl": "https://chaturbate.com"
       }
     ],
-    "sha256": "537ef2276a4de72ec3522c942b7076c4daea03524fdb1edb9a86a3bc7a19dc8c",
-    "size": 125317
+    "sha256": "e287130b8a1ab6805dcca4d8d213a9a05633876a847a95dc81b3a2def78da93f",
+    "size": 130309
   },
   {
     "name": "Aniyomi: Eporner",
