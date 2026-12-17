@@ -2,10 +2,10 @@
   {
     "name": "Aniyomi: Chaturbate",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.chaturbate",
-    "apk": "aniyomi-en.chaturbate-v14.7.apk",
+    "apk": "aniyomi-en.chaturbate-v14.8.apk",
     "lang": "en",
-    "code": 7,
-    "version": "14.7",
+    "code": 8,
+    "version": "14.8",
     "nsfw": 1,
     "sources": [
       {
@@ -15,16 +15,16 @@
         "baseUrl": "https://chaturbate.com"
       }
     ],
-    "sha256": "e287130b8a1ab6805dcca4d8d213a9a05633876a847a95dc81b3a2def78da93f",
-    "size": 130309
+    "sha256": "6ffeb631e0d559b5a9bc58aed28111195503fd97495640541bfb9ff2797092aa",
+    "size": 134960
   },
   {
     "name": "Aniyomi: Eporner",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.eporner",
-    "apk": "aniyomi-en.eporner-v14.31.apk",
+    "apk": "aniyomi-en.eporner-v14.32.apk",
     "lang": "en",
-    "code": 31,
-    "version": "14.31",
+    "code": 32,
+    "version": "14.32",
     "nsfw": 1,
     "sources": [
       {
@@ -34,16 +34,16 @@
         "baseUrl": "https://www.eporner.com"
       }
     ],
-    "sha256": "1b078fe2c58fac09648f88e850e068e371bbbb72041117dc51c9c76b5a6d35ba",
-    "size": 101681
+    "sha256": "b2a7fcda072010119a64f1ceec280708313a707796c5c286bccec19ab1e8f450",
+    "size": 104229
   },
   {
     "name": "Aniyomi: Hentaiser",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.hentaiser",
-    "apk": "aniyomi-en.hentaiser-v14.4.apk",
+    "apk": "aniyomi-en.hentaiser-v14.5.apk",
     "lang": "en",
-    "code": 4,
-    "version": "14.4",
+    "code": 5,
+    "version": "14.5",
     "nsfw": 1,
     "sources": [
       {
@@ -53,16 +53,16 @@
         "baseUrl": "https://app.hentaiser.app"
       }
     ],
-    "sha256": "eff8207330747d1901523e1cb642ca23f1e9d1f7a64c4f8d0630af75b43795cd",
-    "size": 152531
+    "sha256": "d40bff5c38f66b48f944da15593b8599558e3b3a484448a7c4ac648ca46922fc",
+    "size": 154983
   },
   {
     "name": "Aniyomi: PorCore",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.porcore",
-    "apk": "aniyomi-en.porcore-v14.4.apk",
+    "apk": "aniyomi-en.porcore-v14.5.apk",
     "lang": "en",
-    "code": 4,
-    "version": "14.4",
+    "code": 5,
+    "version": "14.5",
     "nsfw": 1,
     "sources": [
       {
@@ -72,16 +72,16 @@
         "baseUrl": "https://porcore.com"
       }
     ],
-    "sha256": "dad7a76f137308982a0727d1096094909e62da94d272176646b6702b69d64384",
-    "size": 104387
+    "sha256": "66941fea4605c6c5912efbf11e2fa13e2b8bf8f4a79ecf26786081a533172b1d",
+    "size": 106655
   },
   {
     "name": "Aniyomi: tPorn",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.tporn",
-    "apk": "aniyomi-en.tporn-v14.4.apk",
+    "apk": "aniyomi-en.tporn-v14.5.apk",
     "lang": "en",
-    "code": 4,
-    "version": "14.4",
+    "code": 5,
+    "version": "14.5",
     "nsfw": 1,
     "sources": [
       {
@@ -91,16 +91,16 @@
         "baseUrl": "https://tporn.xxx"
       }
     ],
-    "sha256": "86935bae6a98ad45b85b2b2abf4c6925a63162238487feca1c8e191602aabd0a",
-    "size": 88950
+    "sha256": "0ceb7f796289257c8d3bdf535a36b7ccc11d0d5ffee4ef7eed0f88b4ae4d02e5",
+    "size": 91348
   },
   {
     "name": "Aniyomi: X-Video",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.xvideo",
-    "apk": "aniyomi-en.xvideo-v14.4.apk",
+    "apk": "aniyomi-en.xvideo-v14.5.apk",
     "lang": "en",
-    "code": 4,
-    "version": "14.4",
+    "code": 5,
+    "version": "14.5",
     "nsfw": 1,
     "sources": [
       {
@@ -110,16 +110,16 @@
         "baseUrl": "https://x-video.tube"
       }
     ],
-    "sha256": "ed7df14a8cb714566a63736459acecf6071677c5563aba1b42e530e6d946c698",
-    "size": 103560
+    "sha256": "b3d71434d6c651dd5dbdeebaf6819ead589edf4dc1024431fce946b9ee6b6b8d",
+    "size": 105980
   },
   {
     "name": "Aniyomi: XVideos",
     "pkg": "eu.kanade.tachiyomi.animeextension.ptbr.xvideos",
-    "apk": "aniyomi-ptbr.xvideos-v14.4.apk",
+    "apk": "aniyomi-ptbr.xvideos-v14.5.apk",
     "lang": "pt-BR",
-    "code": 4,
-    "version": "14.4",
+    "code": 5,
+    "version": "14.5",
     "nsfw": 1,
     "sources": [
       {
@@ -129,7 +129,7 @@
         "baseUrl": "https://www.xvideos.com"
       }
     ],
-    "sha256": "fb65905603c2fd3c93bd3fef807e78849a03a89a495b837bd9a01d79da1b095c",
-    "size": 110734
+    "sha256": "b9521ec01a51e7706477368f48a5ebc52f804a67ad97890a900243e773323329",
+    "size": 121172
   }
 ]
