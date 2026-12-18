@@ -116,10 +116,10 @@
   {
     "name": "Aniyomi: XVideos",
     "pkg": "eu.kanade.tachiyomi.animeextension.ptbr.xvideos",
-    "apk": "aniyomi-ptbr.xvideos-v14.5.apk",
+    "apk": "aniyomi-ptbr.xvideos-v14.6.apk",
     "lang": "pt-BR",
-    "code": 5,
-    "version": "14.5",
+    "code": 6,
+    "version": "14.6",
     "nsfw": 1,
     "sources": [
       {
@@ -129,7 +129,7 @@
         "baseUrl": "https://www.xvideos.com"
       }
     ],
-    "sha256": "b9521ec01a51e7706477368f48a5ebc52f804a67ad97890a900243e773323329",
-    "size": 121172
+    "sha256": "ee09f526e480b8319eec18f26b67f4dca78bd7e7b06cc70f8b9a6c1bfc944ce2",
+    "size": 121212
   }
 ]
