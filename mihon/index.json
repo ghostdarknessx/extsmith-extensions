@@ -2,10 +2,10 @@
   {
     "name": "Tachiyomi: Hentaiser",
     "pkg": "eu.kanade.tachiyomi.extension.en.hentaiser",
-    "apk": "mihon-en.hentaiser-v1.4.7.apk",
+    "apk": "mihon-en.hentaiser-v1.4.8.apk",
     "lang": "en",
-    "code": 7,
-    "version": "1.4.7",
+    "code": 8,
+    "version": "1.4.8",
     "nsfw": 1,
     "sources": [
       {
@@ -15,16 +15,16 @@
         "baseUrl": "https://app.hentaiser.app"
       }
     ],
-    "sha256": "fcb75ce0a1fca04ff7fd2f209219cd9eb4ace7392254685701d8e607eb94b716",
-    "size": 141372
+    "sha256": "7ffb36d20d8b616002be309899be4c85cd40c81528c9f305cf59e9be1fd37e34",
+    "size": 145942
   },
   {
     "name": "Tachiyomi: Revistas & Quadrinhos",
     "pkg": "eu.kanade.tachiyomi.extension.ptbr.revistasquadrinhos",
-    "apk": "mihon-ptbr.revistasquadrinhos-v1.4.9.apk",
+    "apk": "mihon-ptbr.revistasquadrinhos-v1.4.10.apk",
     "lang": "pt-BR",
-    "code": 9,
-    "version": "1.4.9",
+    "code": 10,
+    "version": "1.4.10",
     "nsfw": 1,
     "sources": [
       {
@@ -34,7 +34,7 @@
         "baseUrl": "https://revistasequadrinhos.com"
       }
     ],
-    "sha256": "e2d58b1d85ff2fbf9bffa0dd196a206b70bc018dbcc78753812c1c44e206e0d6",
-    "size": 180096
+    "sha256": "d847b95dc4de0a6ec05afca5f3168dc2031e879acc7dd0f16a75691ddc643373",
+    "size": 184227
   }
 ]
