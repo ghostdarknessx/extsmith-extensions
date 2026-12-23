@@ -59,10 +59,10 @@
   {
     "name": "Aniyomi: PorCore",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.porcore",
-    "apk": "aniyomi-en.porcore-v14.6.apk",
+    "apk": "aniyomi-en.porcore-v14.8.apk",
     "lang": "en",
-    "code": 6,
-    "version": "14.6",
+    "code": 8,
+    "version": "14.8",
     "nsfw": 1,
     "sources": [
       {
@@ -72,8 +72,8 @@
         "baseUrl": "https://porcore.com"
       }
     ],
-    "sha256": "228b78bf6b4fa36366255c717778913792bf2b52464a6e884c8a0d20e741eda4",
-    "size": 113599
+    "sha256": "dcae706509ec8c599737c44fae7db9ffa56fd0eef8fc24d9b249c9e60fad506d",
+    "size": 116804
   },
   {
     "name": "Aniyomi: tPorn",
