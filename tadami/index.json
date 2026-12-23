@@ -110,10 +110,10 @@
   {
     "name": "Tadami: XVideos",
     "pkg": "com.sf.tadami.extension.ptbr.xvideos",
-    "apk": "tadami-ptbr.xvideos-v1.5.9.apk",
+    "apk": "tadami-ptbr.xvideos-v1.5.10.apk",
     "lang": "en",
-    "code": 9,
-    "version": "1.5.9",
+    "code": 10,
+    "version": "1.5.10",
     "sources": [
       {
         "name": "XVideos",
@@ -122,7 +122,7 @@
         "baseUrl": "https://www.xvideos.com"
       }
     ],
-    "sha256": "d079e3ab0f25d511b9d451fa4aa65fa56115a027532f0baa2522fbb7bcd74364",
-    "size": 240834
+    "sha256": "9bf97003c24f45289030ebb29b99779305480391f883e62566e61c0b2aba5c1a",
+    "size": 241610
   }
 ]
