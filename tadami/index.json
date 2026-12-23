@@ -20,10 +20,10 @@
   {
     "name": "Tadami: Eporner",
     "pkg": "com.sf.tadami.extension.en.eporner",
-    "apk": "tadami-en.eporner-v1.5.33.apk",
+    "apk": "tadami-en.eporner-v1.5.35.apk",
     "lang": "en",
-    "code": 33,
-    "version": "1.5.33",
+    "code": 35,
+    "version": "1.5.35",
     "sources": [
       {
         "name": "Eporner",
@@ -32,8 +32,8 @@
         "baseUrl": "https://www.eporner.com"
       }
     ],
-    "sha256": "8cb76689bae917727ca067917d7d8071d0318506f431c2dda6e400bb64a72782",
-    "size": 206182
+    "sha256": "18509c8cc21b3ae166de1781901a4fcaf125e08933f2f4e7d99e4af190fe922e",
+    "size": 213794
   },
   {
     "name": "Tadami: Hentaiser",

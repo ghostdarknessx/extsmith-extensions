@@ -21,10 +21,10 @@
   {
     "name": "Aniyomi: Eporner",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.eporner",
-    "apk": "aniyomi-en.eporner-v14.33.apk",
+    "apk": "aniyomi-en.eporner-v14.35.apk",
     "lang": "en",
-    "code": 33,
-    "version": "14.33",
+    "code": 35,
+    "version": "14.35",
     "nsfw": 1,
     "sources": [
       {
@@ -34,8 +34,8 @@
         "baseUrl": "https://www.eporner.com"
       }
     ],
-    "sha256": "06f293a900ebbb7a8a94f7ee8e9e08cf42f7a4f2b4b90fe9d49d9c19f6a5af98",
-    "size": 111294
+    "sha256": "cb9864221fc4a458c17eebe5ff0c29ea9d1ff8ba4a50231b5469f3bbea6f4ce2",
+    "size": 114523
   },
   {
     "name": "Aniyomi: Hentaiser",
