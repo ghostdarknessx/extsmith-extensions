@@ -74,10 +74,10 @@
   {
     "name": "Tadami: tPorn",
     "pkg": "com.sf.tadami.extension.en.tporn",
-    "apk": "tadami-en.tporn-v1.5.6.apk",
+    "apk": "tadami-en.tporn-v1.5.8.apk",
     "lang": "en",
-    "code": 6,
-    "version": "1.5.6",
+    "code": 8,
+    "version": "1.5.8",
     "sources": [
       {
         "name": "tPorn",
@@ -86,8 +86,8 @@
         "baseUrl": "https://tporn.xxx"
       }
     ],
-    "sha256": "b48eac08dfe84bee72e3db171e7810d9cf6587390942460265fa2d27be95ad3e",
-    "size": 194286
+    "sha256": "183efd8a71707afefc77c78394484342f7492a2d46b65cf587642ae29746f465",
+    "size": 201854
   },
   {
     "name": "Tadami: X-Video",
