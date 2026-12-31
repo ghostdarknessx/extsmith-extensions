@@ -40,10 +40,10 @@
   {
     "name": "Aniyomi: Hentaiser",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.hentaiser",
-    "apk": "aniyomi-en.hentaiser-v14.8.apk",
+    "apk": "aniyomi-en.hentaiser-v14.12.apk",
     "lang": "en",
-    "code": 8,
-    "version": "14.8",
+    "code": 12,
+    "version": "14.12",
     "nsfw": 1,
     "sources": [
       {
@@ -53,8 +53,8 @@
         "baseUrl": "https://app.hentaiser.app"
       }
     ],
-    "sha256": "a26f63a5fb92c286f6f860eb322fb737bc9e45af8c3f82e8b6c19f18c7cc8885",
-    "size": 165317
+    "sha256": "20531e54fbcdd85b098ef62a971eeb9dd6aa74d2c4481006fda6a4eaadc32af8",
+    "size": 172314
   },
   {
     "name": "Aniyomi: PorCore",

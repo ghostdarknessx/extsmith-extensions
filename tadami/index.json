@@ -38,10 +38,10 @@
   {
     "name": "Tadami: Hentaiser",
     "pkg": "com.sf.tadami.extension.en.hentaiser",
-    "apk": "tadami-en.hentaiser-v1.5.8.apk",
+    "apk": "tadami-en.hentaiser-v1.5.12.apk",
     "lang": "en",
-    "code": 8,
-    "version": "1.5.8",
+    "code": 12,
+    "version": "1.5.12",
     "sources": [
       {
         "name": "Hentaiser",
@@ -50,8 +50,8 @@
         "baseUrl": "https://app.hentaiser.app"
       }
     ],
-    "sha256": "b29463a43f24289460981bc358da6f5b1177ae4124973147be643f86fa1fb8df",
-    "size": 267226
+    "sha256": "2126bd86c630ea1b1dd352f6336ec847fc82ca6c0f087803532441312fb1be4f",
+    "size": 283622
   },
   {
     "name": "Tadami: PorCore",
