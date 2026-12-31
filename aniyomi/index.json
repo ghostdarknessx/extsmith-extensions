@@ -78,10 +78,10 @@
   {
     "name": "Aniyomi: tPorn",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.tporn",
-    "apk": "aniyomi-en.tporn-v14.8.apk",
+    "apk": "aniyomi-en.tporn-v14.12.apk",
     "lang": "en",
-    "code": 8,
-    "version": "14.8",
+    "code": 12,
+    "version": "14.12",
     "nsfw": 1,
     "sources": [
       {
@@ -91,8 +91,8 @@
         "baseUrl": "https://tporn.xxx"
       }
     ],
-    "sha256": "6094f181d29c99d29d35a0680ad08555adb863a0ec9cf748887e96e530b733d3",
-    "size": 101704
+    "sha256": "1531ff12223d7ff1237a9679067369143dba27eb501681281da08d417bbea691",
+    "size": 108868
   },
   {
     "name": "Aniyomi: X-Video",
