@@ -56,10 +56,10 @@
   {
     "name": "Tadami: PorCore",
     "pkg": "com.sf.tadami.extension.en.porcore",
-    "apk": "tadami-en.porcore-v1.5.8.apk",
+    "apk": "tadami-en.porcore-v1.5.12.apk",
     "lang": "en",
-    "code": 8,
-    "version": "1.5.8",
+    "code": 12,
+    "version": "1.5.12",
     "sources": [
       {
         "name": "PorCore",
@@ -68,8 +68,8 @@
         "baseUrl": "https://porcore.com"
       }
     ],
-    "sha256": "7f6fee82f5dad77d72619296fafb59212984ef0149417541c25171bb95d35337",
-    "size": 216222
+    "sha256": "eb9f80e1c91f5a0bf653983ab5149aea389a55146255c693dfef4b561bc778fd",
+    "size": 232602
   },
   {
     "name": "Tadami: tPorn",
