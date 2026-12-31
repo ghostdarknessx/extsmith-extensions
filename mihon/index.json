@@ -2,10 +2,10 @@
   {
     "name": "Tachiyomi: Hentaiser",
     "pkg": "eu.kanade.tachiyomi.extension.en.hentaiser",
-    "apk": "mihon-en.hentaiser-v1.4.9.apk",
+    "apk": "mihon-en.hentaiser-v1.4.10.apk",
     "lang": "en",
-    "code": 9,
-    "version": "1.4.9",
+    "code": 10,
+    "version": "1.4.10",
     "nsfw": 1,
     "sources": [
       {
@@ -15,8 +15,8 @@
         "baseUrl": "https://app.hentaiser.app"
       }
     ],
-    "sha256": "2721d56c79c832b685454e7bd06743600fa9cb53b3b24ac06469e23d1b5b5944",
-    "size": 148718
+    "sha256": "f8844487d0e1ec7bf4e5894cb1051a5f73ea1fff76d63d85a4d8fe1c9297c9a4",
+    "size": 150851
   },
   {
     "name": "Tachiyomi: Revistas & Quadrinhos",
