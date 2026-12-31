@@ -21,10 +21,10 @@
   {
     "name": "Tachiyomi: Revistas & Quadrinhos",
     "pkg": "eu.kanade.tachiyomi.extension.ptbr.revistasquadrinhos",
-    "apk": "mihon-ptbr.revistasquadrinhos-v1.4.11.apk",
+    "apk": "mihon-ptbr.revistasquadrinhos-v1.4.12.apk",
     "lang": "pt-BR",
-    "code": 11,
-    "version": "1.4.11",
+    "code": 12,
+    "version": "1.4.12",
     "nsfw": 1,
     "sources": [
       {
@@ -34,7 +34,7 @@
         "baseUrl": "https://revistasequadrinhos.com"
       }
     ],
-    "sha256": "ea63802fe93a3b9ab5366ee49236e9d323d7e6b7462e84ba7707d726b0aa0be2",
-    "size": 187228
+    "sha256": "e0437788b40d71e8a1326990be84e5d9bbb89e16ae1b43aa5b52b3ada3edf3d4",
+    "size": 189725
   }
 ]
