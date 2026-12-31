@@ -92,10 +92,10 @@
   {
     "name": "Tadami: X-Video",
     "pkg": "com.sf.tadami.extension.en.xvideo",
-    "apk": "tadami-en.xvideo-v1.5.8.apk",
+    "apk": "tadami-en.xvideo-v1.5.12.apk",
     "lang": "en",
-    "code": 8,
-    "version": "1.5.8",
+    "code": 12,
+    "version": "1.5.12",
     "sources": [
       {
         "name": "X-Video",
@@ -104,8 +104,8 @@
         "baseUrl": "https://x-video.tube"
       }
     ],
-    "sha256": "d8cf2feec98cddfc682d98419e37ec19431a1e8deef0c90528c4527fa87ff1cf",
-    "size": 216358
+    "sha256": "64682f0ca7989473cfa095b5486dc6e45c121af3573a61436fc7d7fac692020c",
+    "size": 232742
   },
   {
     "name": "Tadami: XVideos",

@@ -97,10 +97,10 @@
   {
     "name": "Aniyomi: X-Video",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.xvideo",
-    "apk": "aniyomi-en.xvideo-v14.8.apk",
+    "apk": "aniyomi-en.xvideo-v14.12.apk",
     "lang": "en",
-    "code": 8,
-    "version": "14.8",
+    "code": 12,
+    "version": "14.12",
     "nsfw": 1,
     "sources": [
       {
@@ -110,8 +110,8 @@
         "baseUrl": "https://x-video.tube"
       }
     ],
-    "sha256": "affee9eaafe5f02450c428aeb3c4b6cca01017e692fca29523c20279e2e23614",
-    "size": 116096
+    "sha256": "1a674a1d27a215eadab01ddc32140b8e7b779d86dbe776c0a77fe735e686ec1c",
+    "size": 123292
   },
   {
     "name": "Aniyomi: XVideos",
